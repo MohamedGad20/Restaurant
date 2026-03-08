@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>مطعم فاخر - تجربة طعام لا مثيل لها</title>
+    <link rel="stylesheet" href="index.Css">
+    <script src="index.JS" defer></script>
+</head>
+
+<body>
+
+    <!-- شريط التنقل -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="logo.png" alt="شعار المطعم" />
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#menu">القائمة</a></li>
+                <li><a href="#about">عن المطعم</a></li>
+                <li><a href="#reservation">حجز طاولة</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- قسم البطل -->
+    <section id="home" class="hero">
+        <div class="hero-text">
+            <h1>مرحبًا بك في مطعمنا الفاخر</h1>
+            <p>استمتع بأشهى الأطباق في أجواء أنيقة تجمع بين الفخامة والراحة.</p>
+            <a href="#reservation" class="cta-btn">احجز طاولتك الآن</a>
+        </div>
+    </section>
+
+    <!-- قسم القائمة -->
+    <section id="menu" class="menu">
+        <h2>قائمة الطعام</h2>
+        <p>اكتشف مجموعة متنوعة من الأطباق العالمية والمحلية التي تم إعدادها بعناية.</p>
+        <div class="menu-items">
+            <div class="menu-item">
+                <img src="dish1.jpg" alt="طبق 1">
+                <h3>طبق لذيذ</h3>
+                <p>أحدث الأطباق المحضرة من أفضل المكونات الطازجة.</p>
+                <p class="price">100 جنيه</p>
+                <button class="order-btn">اطلب الآن</button>
+            </div>
+            <div class="menu-item">
+                <img src="dish2.jpg" alt="طبق 2">
+                <h3>طبق فاخر</h3>
+                <p>مزيج من النكهات الغنية التي لن تجدها في أي مكان آخر.</p>
+                <p class="price">150 جنيه</p>
+                <button class="order-btn">اطلب الآن</button>
+            </div>
+            <div class="menu-item">
+                <img src="dish3.jpg" alt="طبق 3">
+                <h3>طبق مميز</h3>
+                <p>مزيج مثالي من الأطعمة المحلية والعالمية لتجربة طعام فريدة.</p>
+                <p class="price">120 جنيه</p>
+                <button class="order-btn">اطلب الآن</button>
+            </div>
+            <!-- المزيد من الأطباق هنا -->
+            <div class="menu-item">
+                <img src="dish4.jpg" alt="طبق 4">
+                <h3>طبق البحر</h3>
+                <p>أفضل أنواع المأكولات البحرية، طازجة وشهية.</p>
+                <p class="price">180 جنيه</p>
+                <button class="order-btn">اطلب الآن</button>
+            </div>
+            <div class="menu-item">
+                <img src="dish5.jpg" alt="طبق 5">
+                <h3>طبق نباتي</h3>
+                <p>مزيج من الخضروات الطازجة التي تم تحضيرها بعناية.</p>
+                <p class="price">80 جنيه</p>
+                <button class="order-btn">اطلب الآن</button>
+            </div>
+            <div class="menu-item">
+                <img src="dish6.jpg" alt="طبق 6">
+                <h3>طبق حلويات</h3>
+                <p>أفضل الحلويات التي تحضر خصيصًا لك.</p>
+                <p class="price">60 جنيه</p>
+                <button class="order-btn">اطلب الآن</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم حجز الطاولة -->
+    <section id="reservation" class="reservation">
+        <h2>حجز طاولة</h2>
+        <p>إذا كنت ترغب في الاستمتاع بتجربة طعام لا مثيل لها، احجز طاولتك الآن.</p>
+        <form id="reservation-form">
+            <label for="name">الاسم الكامل:</label>
+            <input type="text" id="name" name="name" placeholder="أدخل اسمك" required>
+
+            <label for="date">التاريخ والوقت:</label>
+            <input type="datetime-local" id="date" name="date" required>
+
+            <label for="people">عدد الأشخاص:</label>
+            <input type="number" id="people" name="people" min="1" required>
+
+            <label for="special">طلبات خاصة:</label>
+            <textarea id="special" name="special" placeholder="أخبرنا إذا كان لديك أي طلبات خاصة..."
+                rows="4"></textarea>
+
+            <button type="submit" class="cta-btn">احجز الآن</button>
+        </form>
+    </section>
+
+    <!-- قسم عن المطعم -->
+    <section id="about" class="about">
+        <h2>عن المطعم</h2>
+        <p>نحن نقدم تجربة طعام غير تقليدية في أجواء مليئة بالفخامة والراحة.</p>
+        <div class="about-details">
+            <div>
+                <h3>التاريخ</h3>
+                <p>تأسس مطعمنا في عام 2020 ليصبح الوجهة المفضلة لعشاق الطعام الفاخر.</p>
+            </div>
+            <div>
+                <h3>الموقع</h3>
+                <p>يقع مطعمنا في قلب المدينة، بالقرب من المناطق التجارية والسياحية الرئيسية.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم شهادات العملاء -->
+    <section id="testimonials" class="testimonials">
+        <h2>آراء العملاء</h2>
+        <div class="testimonial-item">
+            <p>"أفضل تجربة طعام مررت بها على الإطلاق! الخدمة ممتازة، والطعام لا يعلى عليه!"</p>
+            <h4>- أحمد محمد</h4>
+        </div>
+        <div class="testimonial-item">
+            <p>"لقد استمتعت بكل لحظة في هذا المطعم، الطعام كان لذيذًا والأجواء رائعة."</p>
+            <h4>- سارة علي</h4>
+        </div>
+        <div class="testimonial-item">
+            <p>"أوصي بشدة بهذا المكان، الأطباق كانت لذيذة للغاية وكل شيء كان في مكانه."</p>
+            <h4>- محمد خالد</h4>
+        </div>
+    </section>
+
+    <!-- قسم الاتصالات -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>إذا كان لديك أي استفسار، يمكنك التواصل معنا عبر الوسائل التالية:</p>
+        <div class="contact-details">
+            <p>Or call us at: 123-456-7890</p>
+            <p>Email us at: <a href="info@restaurant.com">info@restaurant.com</a></p>
+            <p>العنوان: شارع الفخم، المدينة، مصر</p>
+        </div>
+    </section>
+
+    <!-- قسم الخريطة -->
+    <section id="map" class="map">
+        <h2>موقعنا</h2>
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=..." width="600" height="450" style="border:0;"
+                allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- قسم التذييل -->
+    <footer>
+        <div class="footer-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#menu">القائمة</a>
+            <a href="#about">عن المطعم</a>
+            <a href="#reservation">حجز طاولة</a>
+            <a href="#contact">اتصل بنا</a>
+        </div>
+        <p>&copy; 2024 مطعم فاخر | جميع الحقوق محفوظة</p>
+    </footer>
+
+</body>
+
+</html>
